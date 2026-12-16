@@ -28,7 +28,7 @@
 
 現在地・順位・期限・状態は、tasks.yml とホームで見る。Artifact には置かない。一回限りの報告も置かない。
 
-管理は `life/docs/artifacts.md` の1か所で行う。置くときに、元ファイル・データ・終わり方を1行書く。月初の見直しで、Artifact の一覧とこの表を突き合わせ、表に無いものは登録するか削除する。削除する前に、db の中身を書き出して保存する。
+管理は [home の docs/artifacts.md](https://github.com/ktrysyu/home/blob/main/docs/artifacts.md) の1か所で行う。置くときに、元ファイル・データ・終わり方を1行書く。月初の見直しで、Artifact の一覧とこの表を突き合わせ、表に無いものは登録するか削除する。削除する前に、db の中身を書き出して保存する。
 
 ## 閉じるとき
 
